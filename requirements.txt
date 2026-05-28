@@ -1,0 +1,10 @@
+scikit-learn 
+numpy==2.0.0 
+matplotlib 
+pillow 
+transformers 
+torch 
+tensorflow  
+ez-wsi-dicomweb 
+huggingface-hub
+czifile

@@ -1,0 +1,13 @@
+MODEL_ID = "google/medgemma-1.5-4b-it"
+USE_DICOMWEB = True
+BASE_DICOMWEB = "https://healthcare.googleapis.com/v1/projects/hai-cd3-foundations/locations/us-central1/datasets/public/dicomStores/test-images/dicomWeb"
+PATCH_ROOT = "/patches/"
+ROOT = "/path/to/your/project/"
+DATA_ROOT = "/path/to/your/data/"
+MAX_PATCHES = 8
+PATCH_SIZE = 896
+MODEL_NAME = "google/path-foundation"
+MODEL_PATH = "/path/to/your/model/"
+STUDY_UID = "1.3.6.1.4.1.14519.5.2.1.329.6.1001.1709221423111801234567890"
+SERIES_UID = "1.3.6.1.4.1.14519.5.2.1.329.6.1001.1709221423111801234567890"
+MAGNIFICATION = "40x"
